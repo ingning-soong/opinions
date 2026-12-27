@@ -1,11 +1,11 @@
 const ITEM = "Vanilla Latte";
 
 const MENU = {
-  "Vanilla Latte": { pics: ["s1_01", "s1_02", "s1_03", "s1_10", "s1_11"], name: "vanilla latte",
+  "Vanilla Latte": { pics: ["s1_01", "s1_02", "s1_03", "s1_10", "s1_11", "s1_16"], name: "vanilla latte",
     syrups: ["Vanilla syrup", "Sugar-free vanilla syrup"], words: ["Velvety", "Fragrant", "Silky", "Poured", "Topped"] },
-  "Chai Latte": { pics: ["s1_06", "s1_07", "s1_09", "s1_14", "s1_15"], name: "chai latte",
+  "Chai Latte": { pics: ["s1_06", "s1_07", "s1_09", "s1_14", "s1_15", "s1_17"], name: "chai latte",
     syrups: ["Chai syrup", "Sugar-free chai syrup"], words: ["Silky", "Bold", "Richly creamy", "Brewed", "Combined"] },
-  "Strawberry Yogurt Smoothie": { pics: ["s1_04", "s1_05", "s1_08", "s1_12", "s1_13"], name: "strawberry yogurt smoothie",
+  "Strawberry Yogurt Smoothie": { pics: ["s1_04", "s1_05", "s1_08", "s1_12", "s1_13", "s1_18"], name: "strawberry yogurt smoothie",
     syrups: ["Strawberry syrup", "Sugar-free strawberry syrup"], words: ["Velvety", "Ripe", "Thick", "Luscious", "Sliced", "Plain"] }
 }[ITEM];
 const LEVEL = ["Very low", "Very high"];
